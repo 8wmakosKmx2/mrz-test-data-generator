@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mrz-test-data-generator"
+version = "0.1.0"
+description = "Generate valid TD1 and TD3 machine readable zones with correct ICAO check digits, for testing ID verification flows."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["mrz", "test-data", "passport", "id-verification", "icao-9303", "kyc", "qa"]
+
+[project.scripts]
+mrz-gen = "mrz_gen.__main__:main"
+
+[tool.setuptools]
+packages = ["mrz_gen"]
